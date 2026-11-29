@@ -1,0 +1,10 @@
+<article class="tile">
+  {{> cover}}
+  <div class="tile-body">
+    <p class="eyebrow">{{kind}}</p>
+    <h3><a href="{{caseUrl}}">{{title}}</a></h3>
+    <p>{{summary}}</p>
+    {{#if hasResults}}<p class="tile-result"><strong>{{results.0.value}}</strong> {{results.0.label}}</p>{{/if}}
+    {{#if hasTools}}{{> chips}}{{/if}}
+  </div>
+</article>

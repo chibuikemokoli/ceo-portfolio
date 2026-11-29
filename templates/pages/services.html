@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{{> head}}
+</head>
+<body>
+{{> header}}
+<main id="main">
+<section class="page-head"><div class="wrap"><h1>Services</h1><p class="lead">Strategy, design, code and automation from one person, so every piece works with every other piece.</p></div></section>
+<section class="section"><div class="wrap">
+  <div class="grid grid-2">
+  {{#each services}}
+    <div class="panel" id="{{slug}}"><h2>{{title}}</h2><p>{{summary}}</p><ul class="check">{{#each items}}<li>{{.}}</li>{{/each}}</ul></div>
+  {{/each}}
+  </div>
+</div></section>
+<section class="cta"><div class="wrap"><h2>Not sure where to start?</h2><a class="btn btn-light" href="/contact">Tell me about your business</a></div></section>
+</main>
+{{> footer}}
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{{> head}}
+</head>
+<body>
+{{> header}}
+<main id="main">
+<section class="page-head"><div class="wrap">
+  <h1>About</h1>
+  <p class="lead">{{site.aboutText}}</p>
+  <p><a class="btn btn-ghost" href="{{site.cvUrl}}">Download CV</a></p>
+</div></section>
+{{#if experience}}
+<section class="section"><div class="wrap narrow">
+  <h2>Experience</h2>
+  {{#each experience}}<div class="panel"><h3>{{role}}</h3><p class="eyebrow">{{company}} &middot; {{period}}</p><p>{{summary}}</p></div>{{/each}}
+</div></section>
+{{/if}}
+<section class="section alt"><div class="wrap">
+  <h2>What clients say</h2>
+  <div class="grid grid-3">{{#each testimonials}}{{> testimonial}}{{/each}}</div>
+</div></section>
+<section class="section"><div class="wrap">
+  <h2>Writing and elsewhere</h2>
+  <p class="lead">I write about systems, automation and building for scale, on this site and on Medium and Substack.</p>
+  {{> social}}
+</div></section>
+</main>
+{{> footer}}
+</body>
+</html>

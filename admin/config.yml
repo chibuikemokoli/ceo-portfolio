@@ -1,0 +1,202 @@
+# Sveltia CMS (Decap-compatible). Edits commit to GitHub; Vercel then rebuilds the site.
+# Sign in at /admin with "Sign in with token" using a GitHub fine-grained personal access token
+# (repository access: this repo only; permission: Contents read/write).
+backend:
+  name: github
+  repo: chibuikemokoli/ceo-portfolio   # confirm: your-github-username/repo-name
+  branch: main
+
+media_folder: assets/img
+public_folder: /assets/img
+
+collections:
+  - name: work
+    label: Work
+    files:
+      - name: projects
+        label: Websites and earlier work
+        file: content/projects.json
+        format: json
+        fields:
+          - label: Projects
+            name: projects
+            widget: list
+            label_singular: project
+            summary: "{{fields.title}}"
+            fields:
+              - { label: Slug (used in the URL), name: slug, widget: string }
+              - { label: Title, name: title, widget: string }
+              - { label: Website URL, name: url, widget: string, required: false }
+              - { label: Group, name: group, widget: select, options: [website, earlier] }
+              - { label: What I did, name: roles, widget: select, multiple: true, options: [Build, Run, Grow], required: false }
+              - { label: Type of work, name: kind, widget: string }
+              - { label: Short summary, name: summary, widget: text }
+              - { label: Result (optional, shown on the card), name: result, widget: string, required: false }
+              - { label: Screenshot, name: image, widget: image, required: false }
+              - { label: Featured on home page, name: featured, widget: boolean, default: false }
+              - { label: Client (must match a testimonial company to show its quote), name: client, widget: string, required: false }
+              - { label: Industry, name: industry, widget: string, required: false }
+              - { label: Goal (what it needed to achieve), name: goal, widget: text, required: false }
+              - { label: What I built, name: built, widget: list, required: false }
+              - label: Results (numbers shown big)
+                name: results
+                widget: list
+                required: false
+                fields:
+                  - { label: Number, name: value, widget: string }
+                  - { label: What it measures, name: label, widget: string }
+              - { label: Tools and stack, name: tools, widget: list, required: false }
+              - { label: Extra case study text (Markdown), name: story, widget: markdown, required: false }
+              - { label: Order (lower shows first), name: order, widget: number, value_type: int }
+      - name: systems
+        label: Systems
+        file: content/systems.json
+        format: json
+        fields:
+          - label: Systems
+            name: systems
+            widget: list
+            label_singular: system
+            summary: "{{fields.title}}"
+            fields:
+              - { label: Slug (used in the URL), name: slug, widget: string }
+              - { label: Title, name: title, widget: string }
+              - { label: Website URL, name: url, widget: string, required: false }
+              - { label: Group, name: group, widget: hidden, default: system }
+              - { label: What I did, name: roles, widget: select, multiple: true, options: [Build, Run, Grow], required: false }
+              - { label: Type of work, name: kind, widget: string }
+              - { label: Short summary, name: summary, widget: text }
+              - { label: Result (optional), name: result, widget: string, required: false }
+              - { label: Screenshot, name: image, widget: image, required: false }
+              - { label: Featured on home page, name: featured, widget: boolean, default: false }
+              - { label: Client (must match a testimonial company to show its quote), name: client, widget: string, required: false }
+              - { label: Industry, name: industry, widget: string, required: false }
+              - { label: Goal (what it needed to achieve), name: goal, widget: text, required: false }
+              - { label: What I built, name: built, widget: list, required: false }
+              - label: Results (numbers shown big)
+                name: results
+                widget: list
+                required: false
+                fields:
+                  - { label: Number, name: value, widget: string }
+                  - { label: What it measures, name: label, widget: string }
+              - { label: Tools and stack, name: tools, widget: list, required: false }
+              - { label: Extra case study text (Markdown), name: story, widget: markdown, required: false }
+              - { label: Order, name: order, widget: number, value_type: int }
+
+  - name: pages
+    label: Site content
+    files:
+      - name: services
+        label: Services
+        file: content/services.json
+        format: json
+        fields:
+          - label: Services
+            name: services
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { label: Slug, name: slug, widget: string }
+              - { label: Title, name: title, widget: string }
+              - { label: Summary, name: summary, widget: string }
+              - { label: Items, name: items, widget: list }
+              - { label: Order, name: order, widget: number, value_type: int }
+      - name: experience
+        label: Experience
+        file: content/experience.json
+        format: json
+        fields:
+          - label: Experience
+            name: experience
+            widget: list
+            summary: "{{fields.role}} - {{fields.company}}"
+            fields:
+              - { label: Role, name: role, widget: string }
+              - { label: Company (or a generic description if under NDA), name: company, widget: string }
+              - { label: Period, name: period, widget: string }
+              - { label: Summary, name: summary, widget: text }
+              - { label: Order, name: order, widget: number, value_type: int }
+      - name: testimonials
+        label: Testimonials
+        file: content/testimonials.json
+        format: json
+        fields:
+          - label: Testimonials
+            name: testimonials
+            widget: list
+            summary: "{{fields.name}} - {{fields.company}}"
+            fields:
+              - { label: Name, name: name, widget: string }
+              - { label: Role, name: role, widget: string }
+              - { label: Company, name: company, widget: string }
+              - { label: Quote, name: quote, widget: text }
+              - { label: Photo, name: avatar, widget: image, required: false }
+      - name: stats
+        label: The record (home page numbers)
+        file: content/stats.json
+        format: json
+        fields:
+          - label: Numbers
+            name: stats
+            widget: list
+            summary: "{{fields.value}} {{fields.label}}"
+            fields:
+              - { label: Number, name: value, widget: string }
+              - { label: What it measures, name: label, widget: string }
+      - name: tools
+        label: Tools (home page stack)
+        file: content/tools.json
+        format: json
+        fields:
+          - label: Tools
+            name: tools
+            widget: list
+            summary: "{{fields.name}}"
+            fields:
+              - { label: Name, name: name, widget: string }
+              - { label: Icon id (notion, linear, asana, discord, brevo, n8n, shopify, appsscript, github, vercel, ai; blank for none), name: icon, widget: string, required: false }
+              - { label: Show on home page, name: featured, widget: boolean, default: true }
+      - name: settings
+        label: Site settings
+        file: content/settings.json
+        format: json
+        fields:
+          - { label: Name, name: name, widget: string }
+          - { label: Role line, name: role, widget: string }
+          - { label: Site URL, name: siteUrl, widget: string }
+          - { label: Footer tagline, name: tagline, widget: string }
+          - { label: Hero title, name: heroTitle, widget: string }
+          - { label: Hero text, name: heroText, widget: text }
+          - { label: SEO description, name: description, widget: text }
+          - { label: About text, name: aboutText, widget: text }
+          - { label: Call to action, name: ctaText, widget: string }
+          - { label: Email, name: email, widget: string }
+          - { label: Location, name: location, widget: string }
+          - { label: Social share image, name: ogImage, widget: string }
+          - { label: CV file, name: cvUrl, widget: string }
+          - { label: Contact form endpoint, name: formEndpoint, widget: string }
+          - label: Social links
+            name: social
+            widget: object
+            fields:
+              - { label: GitHub, name: github, widget: string }
+              - { label: LinkedIn, name: linkedin, widget: string }
+              - { label: Medium, name: medium, widget: string }
+              - { label: Substack, name: substack, widget: string }
+
+  - name: posts
+    label: Blog posts
+    folder: content/posts
+    format: json
+    extension: json
+    create: true
+    slug: "{{slug}}"
+    summary: "{{title}} ({{date}})"
+    fields:
+      - { label: Title, name: title, widget: string }
+      - { label: Date, name: date, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, picker_utc: true }
+      - { label: Category, name: category, widget: select, options: [Integrations, Design, Email, SEO, Business] }
+      - { label: Summary, name: summary, widget: text }
+      - { label: Draft (hidden from the site), name: draft, widget: boolean, default: true }
+      - { label: Body (Markdown), name: body, widget: markdown }

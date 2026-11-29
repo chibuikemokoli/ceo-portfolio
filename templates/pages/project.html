@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{{> head}}
+</head>
+<body>
+{{> header}}
+<main id="main">
+<section class="page-head"><div class="wrap">
+  <p class="eyebrow"><a href="/work">Work</a> / Case study {{n}}</p>
+  <h1>{{title}}</h1>
+  <p class="lead">{{summary}}</p>
+  {{#if url}}<p class="actions"><a class="btn" href="{{url}}" target="_blank" rel="noopener">Visit live site</a></p>{{/if}}
+</div></section>
+
+<section class="section"><div class="wrap">
+  <div class="case-hero">{{> cover}}</div>
+  <dl class="glance">
+    {{#if client}}<div><dt>Client</dt><dd>{{client}}</dd></div>{{/if}}
+    {{#if industry}}<div><dt>Industry</dt><dd>{{industry}}</dd></div>{{/if}}
+    <div><dt>Work</dt><dd>{{kind}}</dd></div>
+    {{#if roles}}<div><dt>Scope</dt><dd>{{#each roles}}<span class="tag">{{.}}</span> {{/each}}</dd></div>{{/if}}
+  </dl>
+</div></section>
+
+{{#if goal}}
+<section class="section alt"><div class="wrap narrow">
+  <h2>The goal</h2>
+  <p class="statement">{{goal}}</p>
+</div></section>
+{{/if}}
+
+{{#if hasBuilt}}
+<section class="section"><div class="wrap narrow">
+  <h2>What I built</h2>
+  <ul class="check">{{#each built}}<li>{{.}}</li>{{/each}}</ul>
+</div></section>
+{{/if}}
+
+{{#if hasResults}}
+<section class="section alt"><div class="wrap">
+  <h2>Results</h2>
+  <div class="record">{{#each results}}<div><strong>{{value}}</strong><span>{{label}}</span></div>{{/each}}</div>
+</div></section>
+{{/if}}
+
+{{#if hasTools}}
+<section class="section"><div class="wrap narrow">
+  <h2>Stack and tools</h2>
+  {{> chips}}
+</div></section>
+{{/if}}
+
+{{#if quoteList}}
+<section class="section alt"><div class="wrap narrow">
+  <h2>In the client's words</h2>
+  {{#each quoteList}}{{> testimonial}}{{/each}}
+</div></section>
+{{/if}}
+
+{{#if storyHtml}}
+<section class="section"><div class="wrap narrow"><div class="prose">{{{storyHtml}}}</div></div></section>
+{{/if}}
+
+<nav class="pager" aria-label="More case studies">
+  <a href="{{prev.caseUrl}}"><span>Previous</span>{{prev.title}}</a>
+  <a href="{{next.caseUrl}}"><span>Next</span>{{next.title}}</a>
+</nav>
+<section class="cta"><div class="wrap"><h2>Want a result like this?</h2><a class="btn btn-light" href="/contact">Start a project</a></div></section>
+</main>
+{{> footer}}
+</body>
+</html>

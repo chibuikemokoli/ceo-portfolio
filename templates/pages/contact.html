@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{{> head}}
+</head>
+<body>
+{{> header}}
+<main id="main">
+<section class="page-head"><div class="wrap"><h1>Contact</h1><p class="lead">{{site.ctaText}} I reply within 24 hours.</p></div></section>
+<section class="section"><div class="wrap narrow">
+  <form id="contact-form" class="form" data-endpoint="{{site.formEndpoint}}">
+    <label>Name<input type="text" name="Name" required autocomplete="name"></label>
+    <label>Email<input type="email" name="Email" required autocomplete="email"></label>
+    <label>Business<input type="text" name="Business" required></label>
+    <label>Budget<input type="number" name="Budget" inputmode="numeric"></label>
+    <label>Message<textarea name="Message" rows="6" required></textarea></label>
+    <button class="btn" type="submit">Send message</button>
+    <p id="form-status" class="status" role="status" aria-live="polite"></p>
+  </form>
+</div></section>
+<section class="section alt"><div class="wrap">
+  <h2>Or find me here</h2>
+  {{> social}}
+</div></section>
+</main>
+{{> footer}}
+</body>
+</html>

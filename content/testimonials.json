@@ -1,0 +1,53 @@
+{
+  "testimonials": [
+    {
+      "name": "Peggy Okonedo",
+      "role": "Founder",
+      "company": "Words of Hope Foundation",
+      "quote": "You did an outstanding job on our website, Chibuikem! We received rave reviews from a renowned expert in Brands, Communication, and Media, who was particularly impressed with your design. Your entrepreneurial spirit and dedication to your craft are truly admirable. Your incorporation of African American imagery was a great touch.",
+      "avatar": "/assets/img/wohh.png"
+    },
+    {
+      "name": "Chika Ezekaka",
+      "role": "Managing Director",
+      "company": "Astraslide",
+      "quote": "Chibuikem was exceptional in crafting our company's state of the art website and brand. He delivered a site that's both stunning and functional, tailored to our pool construction focus. I would highly recommend him to any business looking for top - notch web development. He's the real deal",
+      "avatar": "/assets/img/astra.png"
+    },
+    {
+      "name": "Emeka Okoli",
+      "role": "Chief Executive Officer",
+      "company": "Leadway Support Australia",
+      "quote": "I couldn't be happier with what Chibuikem has done for my company. Working with him was an absolute pleasure, he maintained positivity and dedication all through the design and development phase. I highly recommend him to anyone seeking a skilled and enthusiastic web developer, 100% recommend!",
+      "avatar": "/assets/img/lwsttp.png"
+    },
+    {
+      "name": "Dera Agoha",
+      "role": "Administrative Manager",
+      "company": "Jonkay Petroleum Limited",
+      "quote": "Chibuikem brought our brand to life with a stunning website that perfectly captures our essence! His creativity, attention to detail, and expertise in web design are truly impressive. Our new website is not only visually appealing but also user- friendly and optimized for maximum impact.We couldn't be happier with the final result!",
+      "avatar": "/assets/img/apple-touch-icon-1.png"
+    },
+    {
+      "name": "Munachi Okoli",
+      "role": "Business Owner",
+      "company": "Dravena Nails",
+      "quote": "The website looks beautiful, super happy with it. It's lovely and the descriptions...10/10!",
+      "avatar": "/assets/img/dravenah.png"
+    },
+    {
+      "name": "Emma Okoli",
+      "role": "Managing Director",
+      "company": "Hero Ports Trade",
+      "quote": "Chibuikem played a key role in building and launching our corporate website. He understood our business needs, translated them into practical digital solutions, and delivered a fast, professional, and user-friendly platform. He also managed our hosting, domain, security, and deployment processes reliably, while providing helpful hardware procurement support and software training for our team. We value his technical expertise, clear communication, and ownership of his work.",
+      "avatar": "/assets/img/apple-touch-icon-2.png"
+    },
+    {
+      "name": "Anna Raji",
+      "role": "Hospitality",
+      "company": "De-ellz Hospital",
+      "quote": "Working with Chibuikem on our email deliverability setup was a smooth and professional experience. He took the time to understand our needs, explained the technical details clearly, and handled the setup with care. We appreciated their attention to detail and practical guidance on maintaining a reliable email configuration.",
+      "avatar": ""
+    }
+  ]
+}

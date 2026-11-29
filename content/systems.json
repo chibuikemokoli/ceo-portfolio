@@ -1,0 +1,59 @@
+{
+  "systems": [
+    {
+      "slug": "de-ellz-email-deliverability",
+      "title": "De-ellz Hospital: Email Deliverability",
+      "url": "https://www.de-ellzhospital.com",
+      "group": "system",
+      "roles": [
+        "Build",
+        "Grow"
+      ],
+      "kind": "Email deliverability system setup",
+      "summary": "Email deliverability system setup for De-ellz Hospital, so the hospital's messages reach inboxes.",
+      "result": "",
+      "image": "",
+      "featured": true,
+      "client": "De-ellz Hospital",
+      "industry": "Healthcare",
+      "goal": "Make sure the hospital's emails reach inboxes.",
+      "built": [
+        "Email deliverability system setup for de-ellzhospital.com"
+      ],
+      "results": [],
+      "tools": [],
+      "story": "",
+      "order": 10
+    },
+    {
+      "slug": "autosales-inventory",
+      "title": "Autosales Website and Inventory System",
+      "url": "https://autos-flax.vercel.app",
+      "group": "system",
+      "roles": [
+        "Build"
+      ],
+      "kind": "Website and inventory management system",
+      "summary": "An autosales website with an inventory management system behind it, AI-generated vehicle content and multi-platform social publishing.",
+      "result": "",
+      "image": "/assets/img/summary.png",
+      "featured": false,
+      "client": "",
+      "industry": "Automotive, Lagos",
+      "goal": "",
+      "built": [
+        "Autosales website and inventory management system",
+        "AI-generated vehicle content",
+        "Multi-platform social publishing",
+        "A static site generator architecture"
+      ],
+      "results": [],
+      "tools": [
+        "AI tools",
+        "Vercel"
+      ],
+      "story": "",
+      "order": 11
+    }
+  ]
+}

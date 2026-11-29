@@ -1,0 +1,12 @@
+<article class="card">
+  {{#if image}}<img class="card-img" src="{{image}}" alt="{{title}} website preview" loading="lazy" width="640" height="400">{{/if}}
+  {{#if noImage}}<div class="card-img ph" aria-hidden="true">{{initial}}</div>{{/if}}
+  <div class="card-body">
+    <p class="eyebrow">{{kind}}</p>
+    <h3>{{title}}</h3>
+    <p>{{summary}}</p>
+    {{#if result}}<p class="result">{{result}}</p>{{/if}}
+    {{#if roles}}<p class="tags">{{#each roles}}<span class="tag">{{.}}</span>{{/each}}</p>{{/if}}
+    <p class="links">{{#if caseUrl}}<a href="{{caseUrl}}">Case study</a>{{/if}}{{#if url}}<a href="{{url}}" target="_blank" rel="noopener">Visit site</a>{{/if}}</p>
+  </div>
+</article>
