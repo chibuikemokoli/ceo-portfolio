@@ -1,0 +1,268 @@
+{
+  "projects": [
+    {
+      "slug": "astraslide",
+      "title": "Astraslide | Rexval",
+      "url": "https://www.astraslide.co",
+      "group": "website",
+      "roles": [
+        "Build",
+        "Run",
+        "Grow"
+      ],
+      "kind": "Branding, website, shop and ongoing growth",
+      "summary": "Brand, website and online shop for a Lagos pool construction and equipment company, then ongoing management of its SEO, email outreach and social media.",
+      "result": "",
+      "image": "/assets/img/astraslide.png",
+      "featured": true,
+      "client": "Astraslide",
+      "industry": "Pool construction and equipment, Lagos",
+      "goal": "Give a pool company with 21 years of service a brand and online presence that match its work, then turn that presence into a steady flow of enquiries.",
+      "built": [
+        "Brand identity and the main website at astraslide.co",
+        "A separate product shop at shop.astraslide.co, driven by a JSON product catalogue",
+        "One monorepo deployed as two Vercel projects, one per domain",
+        "Technical SEO: structured data, sitemap generation, canonical strategy, internal linking and Core Web Vitals work",
+        "Email outreach to real estate developers and facility managers through Brevo",
+        "Facebook, Instagram, X and LinkedIn content planning, designed in Canva and scheduled in Metricool",
+        "GitHub Actions automation and CSS audits to keep the sites healthy"
+      ],
+      "results": [
+        {
+          "value": "15k+",
+          "label": "Digital Insights"
+        },
+        {
+          "value": "~1,600",
+          "label": "outreach emails sent through Brevo"
+        },
+        {
+          "value": "2",
+          "label": "live sites from one codebase: main site and shop"
+        }
+      ],
+      "story": "",
+      "order": 1
+    },
+    {
+      "slug": "leadway-support-australia",
+      "title": "Leadway Support Australia",
+      "url": "https://leadways.com.au",
+      "group": "website",
+      "roles": [
+        "Build"
+      ],
+      "kind": "Website design and development",
+      "summary": "Website design and development for Leadway Support Australia, delivered to an Australian client from Lagos.",
+      "result": "",
+      "image": "/assets/img/leadws.png",
+      "featured": true,
+      "client": "Leadway Support Australia",
+      "industry": "Australia",
+      "goal": "",
+      "built": [
+        "Website design and development for leadways.com.au"
+      ],
+      "results": [],
+      "tools": [],
+      "story": "",
+      "order": 2
+    },
+    {
+      "slug": "jonkay-petroleum",
+      "title": "Jonkay Petroleum",
+      "url": "https://www.jonkaypetroleum.com",
+      "group": "website",
+      "roles": [
+        "Build"
+      ],
+      "kind": "Website design and development",
+      "summary": "Corporate website for Jonkay Petroleum Limited, a Nigerian downstream oil and gas company, built on a vanilla HTML, CSS, JavaScript and JSON stack.",
+      "result": "",
+      "image": "/assets/img/jonkay.png",
+      "featured": true,
+      "client": "Jonkay Petroleum Limited",
+      "industry": "Downstream oil and gas, Nigeria",
+      "goal": "",
+      "built": [
+        "A master architecture document covering the site structure and content model",
+        "A working demo scaffold, then the live site at jonkaypetroleum.com",
+        "Content kept in JSON files so pages can be updated without touching layout code"
+      ],
+      "results": [],
+      "story": "",
+      "order": 3
+    },
+    {
+      "slug": "hero-ports-trade",
+      "title": "Hero Ports Trade",
+      "url": "https://www.heroportstrade.com",
+      "group": "website",
+      "roles": [
+        "Build",
+        "Run"
+      ],
+      "kind": "Website design and development",
+      "summary": "Logistics website for Hero Ports Trade, a Lagos-based clearing and forwarding company.",
+      "result": "",
+      "image": "/assets/img/heropt.png",
+      "featured": true,
+      "client": "Hero Ports Trade",
+      "industry": "Clearing and forwarding, Lagos",
+      "goal": "",
+      "built": [
+        "Logistics website for heroportstrade.com"
+      ],
+      "results": [],
+      "tools": [],
+      "story": "",
+      "order": 4
+    },
+    {
+      "slug": "dravena-nails",
+      "title": "Dravena Nails",
+      "url": "https://www.dravenanails.com.au",
+      "group": "website",
+      "roles": [
+        "Build"
+      ],
+      "kind": "Shopify store",
+      "summary": "Shopify store launch for Dravena Nails, with order fulfilment monitoring designed around Shopify webhooks and the Admin API.",
+      "result": "",
+      "image": "/assets/img/dravena.png",
+      "featured": true,
+      "client": "Dravena Nails",
+      "industry": "E-commerce",
+      "goal": "Launch the store with a clear view of every order from payment to delivery.",
+      "built": [
+        "The Shopify store and its launch",
+        "A design for a lightweight order operations dashboard: Shopify as the source of truth, fed by webhooks and the Admin API, tracking order status, shipping, tracking numbers and exceptions"
+      ],
+      "results": [],
+      "tools": [
+        "Shopify",
+        "Vercel",
+        "Github Actions"
+      ],
+      "story": "",
+      "order": 5
+    },
+    {
+      "slug": "words-of-hope",
+      "title": "Words of Hope Foundation",
+      "url": "https://wordsofhope.vercel.app",
+      "group": "website",
+      "roles": [
+        "Build"
+      ],
+      "kind": "Website design and development",
+      "summary": "Website design and development for Words of Hope Foundation, a trauma relief nonprofit.",
+      "result": "",
+      "image": "/assets/img/wordsofhtrf.png",
+      "featured": false,
+      "client": "Words of Hope Foundation",
+      "industry": "Trauma relief nonprofit",
+      "goal": "",
+      "built": [
+        "Website design and development"
+      ],
+      "results": [],
+      "story": "",
+      "order": 6
+    },
+    {
+      "slug": "cure-threads",
+      "title": "Cure Threads",
+      "url": "https://www.curethreads.co",
+      "group": "earlier",
+      "roles": [
+        "Build"
+      ],
+      "kind": "Website",
+      "summary": "Website for Cure Threads, built and delivered end to end.",
+      "result": "",
+      "image": "",
+      "featured": false,
+      "client": "Cure Threads",
+      "industry": "",
+      "goal": "",
+      "built": [
+        "Website design and development for curethreads.co"
+      ],
+      "results": [],
+      "tools": [],
+      "story": "",
+      "order": 7
+    },
+    {
+      "slug": "delve",
+      "title": "Delve | Non-custodial Wallet",
+      "url": "https://delve-nft.vercel.app",
+      "group": "earlier",
+      "roles": [],
+      "kind": "Website template",
+      "summary": "Website template for a non-custodial wallet.",
+      "result": "",
+      "image": "/assets/img/delve.png",
+      "featured": false,
+      "client": "",
+      "industry": "",
+      "goal": "",
+      "built": [
+        "Website template design and build"
+      ],
+      "results": [],
+      "tools": [
+        "HTML/CSS/JS",
+        "Vercel"
+      ],
+      "story": "",
+      "order": 20
+    },
+    {
+      "slug": "grit-fitness",
+      "title": "Grit Fitness",
+      "url": "https://grit-fitness.vercel.app",
+      "group": "earlier",
+      "roles": [],
+      "kind": "Website template",
+      "summary": "Website template for a fitness brand.",
+      "result": "",
+      "image": "/assets/img/grit.png",
+      "featured": false,
+      "client": "",
+      "industry": "",
+      "goal": "",
+      "built": [
+        "Website template design and build"
+      ],
+      "results": [],
+      "story": "",
+      "order": 21
+    },
+    {
+      "slug": "fifteen-thirty-four",
+      "title": "FIFTEEN - THIRTY FOUR",
+      "url": "https://15-34.vercel.app",
+      "group": "earlier",
+      "roles": [
+        "Build"
+      ],
+      "kind": "Branding and website design",
+      "summary": "Branding and website design for the FIFTEEN - THIRTY FOUR brand.",
+      "result": "",
+      "image": "/assets/img/13-34.png",
+      "featured": false,
+      "client": "FIFTEEN - THIRTY FOUR",
+      "industry": "",
+      "goal": "",
+      "built": [
+        "Brand identity",
+        "Website design and build"
+      ],
+      "results": [],
+      "story": "",
+      "order": 22
+    }
+  ]
+}

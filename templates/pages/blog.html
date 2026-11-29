@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{{> head}}
+</head>
+<body>
+{{> header}}
+<main id="main">
+<section class="page-head"><div class="wrap"><h1>Blog</h1><p class="lead">Field notes on systems, automation, integrations and building for scale. Also on <a href="{{site.social.medium}}" rel="noopener">Medium</a> and <a href="{{site.social.substack}}" rel="noopener">Substack</a>.</p></div></section>
+<section class="section"><div class="wrap">
+  {{#if posts}}<div class="grid grid-3">
+  {{#each posts}}
+    <a class="panel post" href="/blog/{{slug}}"><p class="eyebrow">{{category}} &middot; {{dateLabel}}</p><h3>{{title}}</h3><p>{{summary}}</p></a>
+  {{/each}}
+  </div>{{/if}}
+  {{#if noPosts}}<p class="lead">New articles are on the way. Until then, read my writing on <a href="{{site.social.medium}}" rel="noopener">Medium</a> and <a href="{{site.social.substack}}" rel="noopener">Substack</a>.</p>{{/if}}
+</div></section>
+</main>
+{{> footer}}
+</body>
+</html>

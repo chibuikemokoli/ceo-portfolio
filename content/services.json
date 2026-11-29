@@ -1,0 +1,56 @@
+{
+  "services": [
+    {
+      "slug": "systems",
+      "title": "Software, Systems & Automation",
+      "summary": "Custom business systems, dashboards, integrations and automated workflows that simplify processes and connect operations.",
+      "items": [
+        "Business management systems and custom applications",
+        "Dashboards, analytics and reporting",
+        "Workflow automation and process optimisation",
+        "APIs, webhooks and third-party integrations",
+        "Email systems and deliverability configuration"
+      ],
+      "order": 1
+    },
+    {
+      "slug": "web-dev",
+      "title": "Web Development & Digital Platforms",
+      "summary": "Responsive websites, web applications and digital platforms engineered for performance, usability and business growth.",
+      "items": [
+        "Corporate, business and e-commerce websites",
+        "Custom web applications and interactive platforms",
+        "Responsive frontend development and UI implementation",
+        "CMS and dynamic content management solutions",
+        "Website performance, SEO and technical optimisation"
+      ],
+      "order": 2
+    },
+    {
+      "slug": "IT",
+      "title": "IT Infrastructure & Technical Support",
+      "summary": "IT administration, network management, cloud services, system configuration and technical support that keep technology running.",
+      "items": [
+        "IT support, troubleshooting and asset management",
+        "Network infrastructure and LAN/WAN administration",
+        "Microsoft 365, Google Workspace and email administration",
+        "Windows, Linux and server configuration",
+        "System deployment, security and endpoint management"
+      ],
+      "order": 3
+    },
+    {
+      "slug": "branding",
+      "title": "Branding & Digital Experience",
+      "summary": "Brand identity, visual communication, UI/UX design and digital content that create consistent and meaningful brand experiences.",
+      "items": [
+        "Brand identity and visual design systems",
+        "UI/UX design and interface development",
+        "Marketing graphics and advertising creatives",
+        "Social media management and content strategy",
+        "Digital communication and brand development"
+      ],
+      "order": 4
+    }
+  ]
+}

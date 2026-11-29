@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{{> head}}
+</head>
+<body>
+{{> header}}
+<main id="main">
+<section class="page-head"><div class="wrap"><h1>Real projects. Practical solutions.</h1><p class="lead">From concept and architecture to engineering, implementation and results. Some engagements remain confidential.</p></div></section>
+<section class="section"><div class="wrap">
+  <h2>Websites and platforms</h2>
+  <div class="tiles">{{#each websites}}{{> tile}}{{/each}}</div>
+</div></section>
+<section class="section alt"><div class="wrap">
+  <h2>Systems and automations</h2>
+  <div class="tiles">{{#each systems}}{{> tile}}{{/each}}</div>
+</div></section>
+<section class="section"><div class="wrap">
+  <h2>Earlier work and concepts</h2>
+  <ul class="rows">{{#each earlier}}{{> index-row}}{{/each}}</ul>
+</div></section>
+<section class="cta"><div class="wrap"><h2>Have a system in mind?</h2><a class="btn btn-light" href="/contact">Start a project</a></div></section>
+</main>
+{{> footer}}
+</body>
+</html>

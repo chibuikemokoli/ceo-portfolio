@@ -1,0 +1,20 @@
+{{> icons}}
+<footer class="site-footer">
+  <div class="wrap foot">
+    <div>
+      <p class="brand">{{site.name}}</p>
+      <p class="muted">{{site.tagline}}</p>
+      <p class="muted">{{site.location}}</p>
+    </div>
+    <nav aria-label="Footer">
+      <p class="foot-title">Explore</p>
+      <a href="/work">Work</a><a href="/services">Services</a><a href="/about">About</a><a href="/blog">Blog</a><a href="/contact">Contact</a>
+    </nav>
+    <nav aria-label="Social and contact">
+      <p class="foot-title">Elsewhere</p>
+      {{> social}}
+    </nav>
+  </div>
+  <p class="wrap copy">&copy; {{year}} {{site.name}}. All rights reserved.</p>
+</footer>
+<script src="/assets/js/site.js" defer></script>

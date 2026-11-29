@@ -1,0 +1,5 @@
+dist/
+node_modules/
+project_dump.txt
+.vercel/
+vercel.json.old

@@ -1,3 +1,58 @@
 {
-    "cleanUrls": true
+  "buildCommand": "node build.js",
+  "outputDirectory": "dist",
+  "cleanUrls": true,
+  "headers": [
+    {
+      "source": "/admin/(.*)",
+      "headers": [
+        {
+          "key": "Cross-Origin-Opener-Policy",
+          "value": "same-origin-allow-popups"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/design",
+      "destination": "/work",
+      "permanent": true
+    },
+    {
+      "source": "/design.html",
+      "destination": "/work",
+      "permanent": true
+    },
+    {
+      "source": "/spotlight",
+      "destination": "/work",
+      "permanent": true
+    },
+    {
+      "source": "/spotlight.html",
+      "destination": "/work",
+      "permanent": true
+    },
+    {
+      "source": "/blog/10-best-websites-for-business-web-design-inspiration",
+      "destination": "/blog",
+      "permanent": false
+    },
+    {
+      "source": "/blog/10-best-websites-for-business-web-design-inspiration.html",
+      "destination": "/blog",
+      "permanent": false
+    },
+    {
+      "source": "/blog/integrating-contact-form-to-google-sheets",
+      "destination": "/blog",
+      "permanent": false
+    },
+    {
+      "source": "/blog/integrating-contact-form-to-google-sheets.html",
+      "destination": "/blog",
+      "permanent": false
+    }
+  ]
 }

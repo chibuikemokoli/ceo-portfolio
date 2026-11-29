@@ -1,0 +1,53 @@
+{
+  "experience": [
+    {
+      "role": "Web Solutions Engineer",
+      "company": "Hero Ports Trade",
+      "period": "2026",
+      "summary": "www.heroportstrade.com",
+      "order": 1
+    },
+    {
+      "role": "Web Developer",
+      "company": "Jonkay Petroleum",
+      "period": "2026",
+      "summary": "www.jonkaypetroleum.com",
+      "order": 2
+    },
+    {
+      "role": "Shopify Developer",
+      "company": "Dravena Nails",
+      "period": "2025",
+      "summary": "www.dravenanails.com.au",
+      "order": 3
+    },
+    {
+      "role": "Ecommerce Developer",
+      "company": "Cure Threads",
+      "period": "2025",
+      "summary": "www.curethreads.co",
+      "order": 4
+    },
+    {
+      "role": "Web Solutions Engineer",
+      "company": "Astraslide",
+      "period": "2024 - Present",
+      "summary": "www.astraslide.co & shop.astraslide.co",
+      "order": 5
+    },
+    {
+      "role": "Web Developer",
+      "company": "Leadway Support Australia",
+      "period": "2022",
+      "summary": "www.leadways.com.au",
+      "order": 6
+    },
+    {
+      "role": "Email Deliverability Specialist",
+      "company": "De-ellz Hospital",
+      "period": "2025",
+      "summary": "www.de-ellzhospital.com",
+      "order": 7
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{{> head}}
+</head>
+<body>
+{{> header}}
+<main id="main">
+<section class="hero"><div class="wrap">
+  <p class="eyebrow">{{site.role}}</p>
+  <h1>{{site.heroTitle}}</h1>
+  <p class="lead">{{site.heroText}}</p>
+  <p class="actions"><a class="btn" href="/contact">Start a project</a><a class="btn btn-ghost" href="/work">See the work</a></p>
+</div></section>
+
+<section class="section intro" id="about"><div class="wrap">
+  <h2 data-label="About my work">What I do</h2>
+  <div class="intro-grid">
+    <div class="intro-copy">
+      <p>I build the whole stack for schools and businesses: websites, dashboards, branding, management systems and the automations that connect them. I work where design, code and operations meet, taking an idea from the first sketch to something running in production, then staying on to run and grow it.</p>
+      <p>I've built for logistics, petroleum, healthcare, e-commerce, automotive and nonprofit clients in Nigeria and Australia, including <a href="/work/astraslide">Astraslide</a>, <a href="/work/jonkay-petroleum">Jonkay Petroleum</a> and <a href="/work/hero-ports-trade">Hero Ports Trade</a>.</p>
+      <p>I also write about systems, automation and building for scale on <a href="{{site.social.medium}}" rel="noopener">Medium</a> and <a href="{{site.social.substack}}" rel="noopener">Substack</a>.</p>
+    </div>
+    <nav class="jump" aria-label="On this page">
+      <p class="jump-title">Jump to</p>
+      <a href="#record">The numbers</a>
+      <a href="#build">Everything I build</a>
+      <a href="#method">How I deliver</a>
+      <a href="#tools">The tools</a>
+      <a href="#work">Selected work</a>
+      <a href="#clients">Client feedback</a>
+    </nav>
+  </div>
+</div></section>
+
+<section class="section alt" id="record"><div class="wrap">
+  <h2 data-label="The record">By the numbers</h2>
+  <div class="record">
+  {{#each stats}}<div><strong>{{value}}</strong><span>{{label}}</span></div>{{/each}}
+  </div>
+</div></section>
+
+<section class="section" id="build"><div class="wrap">
+  <h2 data-label="Services">Everything I build, connected.</h2>
+  <p class="lead">Most businesses run on tools that never talk to each other. I design, code and connect them, so data moves on its own and your team stops doing the copy-paste.</p>
+  <div class="grid grid-4">
+  {{#each services}}
+    <div class="panel"><h3>{{title}}</h3><p>{{summary}}</p></div>
+  {{/each}}
+  </div>
+  <p><a href="/services">See everything I build</a></p>
+</div></section>
+
+<section class="section alt" id="method"><div class="wrap">
+  <h2 data-label="Method">How I deliver.</h2>
+  <div class="grid grid-4">
+    <div class="panel"><h3>Connected by design</h3><p>I engineer digital ecosystems where websites, applications, infrastructure and business tools work together through reliable integrations and shared workflows.</p></div>
+    <div class="panel"><h3>Built for real operations</h3><p>I turn manual processes into structured, efficient systems through automation, data integration and practical technology solutions.</p></div>
+    <div class="panel"><h3>Technical meets creative</h3><p>I bring engineering, interface design and brand thinking together to create solutions that are functional, intuitive and consistent.</p></div>
+    <div class="panel"><h3>From concept to implementation</h3><p>I take projects beyond planning, handling development, deployment, integration and ongoing technical support to ensure solutions work in practice.</p></div>
+  </div>
+</div></section>
+
+<section class="section" id="tools"><div class="wrap">
+  <h2 data-label="The stack">Tools I wire together.</h2>
+  <p class="lead">Project management in Linear, Asana and Notion. Team alerts in Discord. Email in Brevo. Automation in n8n and Google Apps Script. Commerce in Shopify. Creative work in Canva and AI tools.</p>
+  <div class="tools-band">{{> chips}}</div>
+</div></section>
+
+<section class="section alt" id="work"><div class="wrap">
+  <h2 data-label="Selected work">Proof, in production.</h2>
+  <div class="cases">
+  {{#each featured}}{{> case}}{{/each}}
+  </div>
+  <p><a href="/work">View all {{allWork.length}} case studies</a></p>
+</div></section>
+
+<section class="section" id="clients"><div class="wrap">
+  <h2 data-label="Clients">What clients say</h2>
+  <div class="grid grid-3">
+  {{#each testimonials}}{{> testimonial}}{{/each}}
+  </div>
+</div></section>
+
+{{#if latestPosts}}
+<section class="section alt" id="writing"><div class="wrap">
+  <h2 data-label="Writing">Latest writing</h2>
+  <div class="grid grid-3">
+  {{#each latestPosts}}
+    <a class="panel post" href="/blog/{{slug}}"><p class="eyebrow">{{category}}</p><h3>{{title}}</h3><p>{{summary}}</p></a>
+  {{/each}}
+  </div>
+  <p><a href="/blog">All articles</a></p>
+</div></section>
+{{/if}}
+
+<section class="cta"><div class="wrap">
+  <h2>{{site.ctaText}}</h2>
+  <a class="btn btn-light" href="/contact">Start a project</a>
+</div></section>
+</main>
+{{> footer}}
+</body>
+</html>

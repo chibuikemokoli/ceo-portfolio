@@ -1,0 +1,11 @@
+<article class="case">
+  <a class="case-cover" href="{{caseUrl}}" tabindex="-1" aria-hidden="true">{{> cover}}</a>
+  <div class="case-body">
+    <p class="eyebrow">{{n}} / {{kind}}</p>
+    <h3><a href="{{caseUrl}}">{{title}}</a></h3>
+    <p>{{summary}}</p>
+    {{#if hasResults}}<ul class="mini-results">{{#each resultsTop}}<li><strong>{{value}}</strong><span>{{label}}</span></li>{{/each}}</ul>{{/if}}
+    {{#if hasTools}}{{> chips}}{{/if}}
+    <p><a class="btn btn-ghost" href="{{caseUrl}}">Read the case study</a></p>
+  </div>
+</article>

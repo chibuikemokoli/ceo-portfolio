@@ -1,0 +1,64 @@
+{
+  "tools": [
+    {
+      "name": "Notion",
+      "icon": "notion",
+      "featured": true
+    },
+    {
+      "name": "Linear",
+      "icon": "linear",
+      "featured": true
+    },
+    {
+      "name": "Asana",
+      "icon": "asana",
+      "featured": true
+    },
+    {
+      "name": "Discord",
+      "icon": "discord",
+      "featured": true
+    },
+    {
+      "name": "Brevo",
+      "icon": "brevo",
+      "featured": true
+    },
+    {
+      "name": "n8n",
+      "icon": "n8n",
+      "featured": true
+    },
+    {
+      "name": "Google Apps Script",
+      "icon": "appsscript",
+      "featured": true
+    },
+    {
+      "name": "Shopify",
+      "icon": "shopify",
+      "featured": true
+    },
+    {
+      "name": "Canva",
+      "icon": "",
+      "featured": true
+    },
+    {
+      "name": "AI tools",
+      "icon": "ai",
+      "featured": true
+    },
+    {
+      "name": "GitHub",
+      "icon": "github",
+      "featured": true
+    },
+    {
+      "name": "Vercel",
+      "icon": "vercel",
+      "featured": true
+    }
+  ]
+}
