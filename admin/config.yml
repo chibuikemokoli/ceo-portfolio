@@ -4,7 +4,7 @@
 backend:
   name: github
   repo: chibuikemokoli/ceo-portfolio   # confirm: your-github-username/repo-name
-  branch: main
+  branch: master
 
 media_folder: assets/img
 public_folder: /assets/img
